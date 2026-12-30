@@ -85,7 +85,7 @@ class Rose:
 
 
 PAGE = ["사랑해     我爱你", "kocham cię ti amo", "愛してる je t'aime", "seni seviyorum",
-        "я тебя люблю", "i love you", "σ'αγαπώ", "te amo", "♥"]
+        "я тебя люблю", "i love you akshat", "σ'αγαπώ", "te amo", "♥"]
 
 
 def letter():
